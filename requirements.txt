@@ -1,0 +1,14 @@
+# Core dependencies
+pydantic>=2.0.0
+pdfplumber>=0.10.0
+
+# API framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# CLI
+click>=8.1.0
+
+# Optional: for better date parsing
+python-dateutil>=2.8.0
+
